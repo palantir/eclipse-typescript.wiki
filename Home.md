@@ -1,1 +1,1 @@
-[Development](Development)
+[Development](wiki/Development)
