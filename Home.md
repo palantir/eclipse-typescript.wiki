@@ -1,1 +1,1 @@
-Welcome to the eclipse-typescript wiki!
+[Development](Development)
