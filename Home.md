@@ -1,3 +1,5 @@
+## Developing
+
 ### Tools
 * [Eclipse](http://www.eclipse.org/downloads/) (Standard distribution)
 * [Eclipse Checkstyle plug-in](http://eclipse-cs.sourceforge.net/)
