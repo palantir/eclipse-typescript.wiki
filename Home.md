@@ -1,8 +1,3 @@
-## Using
-
-* I've installed the plugin and configured the TypeScript builder, but no JS output is generated when I build!
-   How do I diagnose what is wrong?
-
 ## Developing
 
 ### Tools
