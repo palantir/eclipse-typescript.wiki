@@ -27,3 +27,6 @@ The update site will be in com.palantir.typescript.p2updatesite/target/repositor
 * Ensure there are no warnings/errors in Eclipse (with Checkstyle and FindBugs installed)
 * Ensure the Grunt and Maven builds succeed
 * Submit a pull request
+
+### Develop Update Site
+There is a branch of eclipse-typescript which is periodically updated to track the develop branch of the TypeScript repository.  It may also contain fixes and enhancements only possible using the unreleased TypeScript code.  The site can be found at: http://eclipse-update.palantir.com/eclipse-typescript-develop/
