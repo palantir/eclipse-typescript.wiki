@@ -1,3 +1,20 @@
+## Tips & Tricks
+Instead of using the Eclipse plug-in's TypeScript compilation support, its also possible to use the built-in Eclipse builder functionality directly by running tsc (the TypeScript compiler) as an external tool:
+**Project properties -> Builders**
+Add new "Program" builder
+Location: ...\tsc
+Working Directory: `${project_loc}`
+Arguments: `--source-map --out build.js src/index.ts`
+
+**Build options:**
+[ ] Allocate Console
+[ ] Launch in background
+[x] During auto builds (other checks empty)
+[x] Specify working set of relevant resources
+  Check your src directory
+
+Now if you have Project -> Build automatically checked, it should *compile automatically when saving*.
+
 ## Developing
 
 ### Tools
