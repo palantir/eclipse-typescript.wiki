@@ -1,10 +1,10 @@
 ## Tips & Tricks
 Instead of using the Eclipse plug-in's TypeScript compilation support, its also possible to use the built-in Eclipse builder functionality directly by running tsc (the TypeScript compiler) as an external tool:
-**Project properties -> Builders**
-Add new "Program" builder
-Location: ...\tsc
-Working Directory: `${project_loc}`
-Arguments: `--source-map --out build.js src/index.ts`
+* **Project properties -> Builders**
+* Add new "Program" builder
+* Location: ...\tsc
+* Working Directory: `${project_loc}`
+* Arguments: `--source-map --out build.js src/index.ts`
 
 **Build options:**
 [ ] Allocate Console
