@@ -27,8 +27,6 @@ Now if you have Project -> Build automatically checked, it should *compile autom
 
 ### Initial Setup
     git clone git@github.com:palantir/eclipse-typescript.git
-    git submodule init
-    git submodule update
     npm install
 
 ### Debugging
